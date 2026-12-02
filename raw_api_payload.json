@@ -1,0 +1,8 @@
+[
+  {"id": 101, "product": "  wireless mouse ", "category": "electronics", "price": 25.0, "rating": {"rate": 4.5, "count": 120}},
+  {"id": 102, "product": "MECHANICAL KEYBOARD", "category": "  Electronics ", "price": 75.0, "rating": {"rate": 4.8, "count": 340}},
+  {"id": 101, "product": "  wireless mouse ", "category": "electronics", "price": 25.0, "rating": {"rate": 4.5, "count": 120}},
+  {"id": 103, "product": "desk lamp", "category": "OFFICE", "price": null, "rating": {"rate": 4.2, "count": 85}},
+  {"id": 104, "product": "  ergonomic chair ", "category": "  office ", "price": 190.0, "rating": {"rate": 4.7, "count": 210}},
+  {"id": 105, "product": "usb-c hub", "category": "ELECTRONICS", "price": 40.0, "rating": {"rate": 4.4, "count": 150}}
+]
